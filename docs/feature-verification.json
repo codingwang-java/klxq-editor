@@ -1,0 +1,991 @@
+{
+  "generatedAt": "2026-12-16T15:30:39.912Z",
+  "url": "http://127.0.0.1:4173/",
+  "total": 68,
+  "counts": {
+    "local-substitute": 14,
+    "verified": 52,
+    "reference-equivalent": 2
+  },
+  "byImplementation": {
+    "local": 14,
+    "full": 52,
+    "reference": 2
+  },
+  "consoleErrors": [],
+  "pageErrors": [],
+  "results": [
+    {
+      "id": "ai-client",
+      "name": "Client AI Toolkit",
+      "category": "ai",
+      "implementation": "local",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/ai/ai-toolkit/client/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "resultPreview": "执行检查清单\n☐ 确认目标、范围与验收标准\n☐",
+        "paragraphsBefore": 38,
+        "paragraphsAfter": 45
+      }
+    },
+    {
+      "id": "comments",
+      "name": "Comments",
+      "category": "review",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/comments/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "quote": "可探索",
+        "cardPreview": "我\n我\n12/16 23:29:19\n进行中\n“可探索”\n\n浏览器逐项审计评论\n\n解决\n删除",
+        "marksBefore": 1,
+        "marksAfter": 2
+      }
+    },
+    {
+      "id": "tracked-changes",
+      "name": "Tracked Changes",
+      "category": "review",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/tracked-changes/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "activeTab": "审阅\n0",
+        "open": true
+      }
+    },
+    {
+      "id": "snapshot-compare",
+      "name": "SnapshotCompare",
+      "category": "compare",
+      "implementation": "local",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/collaboration/documents/snapshot-compare",
+      "status": "local-substitute",
+      "evidence": {
+        "snapshots": 1,
+        "markerFound": true,
+        "diffAddedNodes": 1,
+        "diffPreview": "✨ Tiptap 编辑器功能图谱\n这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验。\n粗体、斜体、下划线、删"
+      }
+    },
+    {
+      "id": "compare-inline",
+      "name": "文档比较与分栏",
+      "category": "compare",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/compare/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "snapshots": 1,
+        "markerFound": true,
+        "diffAddedNodes": 1,
+        "diffPreview": "✨ Tiptap 编辑器功能图谱\n这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验。\n粗体、斜体、下划线、删"
+      }
+    },
+    {
+      "id": "conversion",
+      "name": "Conversion",
+      "category": "conversion",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/conversion/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "tabs": [
+          "导出当前文档",
+          "导入文件替换"
+        ],
+        "filename": "Tiptap 全功能逆向笔记.md",
+        "bytes": 4859,
+        "head": "# :sparkles: Tiptap 编辑器功能图谱\n\n这是一个运行在本地的 **Tiptap** 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可"
+      }
+    },
+    {
+      "id": "composable-protection",
+      "name": "内容保护 / Locked Sections",
+      "category": "composable",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/composable-docs/content-protection/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "beforeTotal": 1,
+        "afterTotal": 2,
+        "beforeLocked": 0,
+        "afterLocked": 1,
+        "lockedAfter": 0,
+        "unlockedAfter": 2,
+        "buttonText": "解锁",
+        "protection": {
+          "found": true,
+          "unchanged": true,
+          "sample": "受保护章节 · 编辑保护 这段内容处于锁定状态：普通编辑会被事务过滤器拦",
+          "lockedClass": "locked-node is-locked"
+        }
+      }
+    },
+    {
+      "id": "composable-slots",
+      "name": "Slots / 插槽",
+      "category": "composable",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/composable-docs/slots/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "renamed": "⟦\n审计插槽\n⟧"
+      }
+    },
+    {
+      "id": "diagrams",
+      "name": "Diagrams / Mermaid",
+      "category": "diagrams",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/diagrams/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "svgCount": 2,
+        "sourceHead": "graph TD\n  A[想法] --> B{评审}\n  B -->|通过| C[白板方案]\n  B"
+      }
+    },
+    {
+      "id": "pages",
+      "name": "Pages",
+      "category": "pages",
+      "implementation": "local",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/pages/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "pageView": true,
+        "width": 794
+      }
+    },
+    {
+      "id": "whiteboard",
+      "name": "Whiteboard",
+      "category": "whiteboard",
+      "implementation": "local",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/whiteboard/getting-started/overview",
+      "status": "local-substitute",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "toolCount": 9,
+        "shapesBefore": 4,
+        "shapesAfter": 5
+      }
+    },
+    {
+      "id": "ruby-text",
+      "name": "Ruby 文本",
+      "category": "text-formatting",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/ruby-text",
+      "status": "verified",
+      "evidence": {
+        "selector": "ruby",
+        "evidence": "<ruby rt=\"zhù yīn\">可探索<rt contenteditable=\"false\" class=\"ProseMirror-widget\">zhù yīn</rt></ruby>"
+      }
+    },
+    {
+      "id": "superscript",
+      "name": "上标",
+      "category": "text-formatting",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/superscript",
+      "status": "verified",
+      "evidence": {
+        "selector": "sup",
+        "evidence": "<sup>可探索</sup>"
+      }
+    },
+    {
+      "id": "italic",
+      "name": "斜体",
+      "category": "text-formatting",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/italic",
+      "status": "verified",
+      "evidence": {
+        "selector": "em",
+        "evidence": "<em>可探索</em>"
+      }
+    },
+    {
+      "id": "bold",
+      "name": "粗体",
+      "category": "text-formatting",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/bold",
+      "status": "verified",
+      "evidence": {
+        "selector": "strong",
+        "evidence": "<strong>可探索</strong>"
+      }
+    },
+    {
+      "id": "highlight",
+      "name": "高亮",
+      "category": "text-formatting",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/highlight",
+      "status": "verified",
+      "evidence": {
+        "selector": "mark[data-color=\"#c7f464\"]",
+        "evidence": "<mark data-color=\"#c7f464\" style=\"background-color: rgb(199, 244, 100); color: inherit;\">可探索</mark>"
+      }
+    },
+    {
+      "id": "font-size",
+      "name": "字体大小",
+      "category": "text-styling",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/fontsize",
+      "status": "verified",
+      "evidence": {
+        "selector": "span[style*=\"font-size\"]",
+        "evidence": "<span style=\"font-size: 20px;\">可探索</span>"
+      }
+    },
+    {
+      "id": "text-align",
+      "name": "文本对齐",
+      "category": "text-styling",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/textalign",
+      "status": "verified",
+      "evidence": {
+        "evidence": "<p data-id=\"2f1965dc-cdc6-4942-a3fa-b41da4ae1a30\" class=\"has-focus\" style=\"text-align: center;\">这是一个运行在本地的 <strong>Tiptap</strong> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a target=\"_blank\" rel=\"noopen"
+      }
+    },
+    {
+      "id": "line-height",
+      "name": "行高",
+      "category": "text-styling",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/line-height",
+      "status": "verified",
+      "evidence": {
+        "evidence": "<span style=\"line-height: 1.9;\">收拢</span>"
+      }
+    },
+    {
+      "id": "details",
+      "name": "Details",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/details",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "expandable": true
+      }
+    },
+    {
+      "id": "details-content",
+      "name": "DetailsContent",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/details-content",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "insertedText": "这是 Details 扩展的可折叠内容块，点击摘要行即可展开或收起。"
+      }
+    },
+    {
+      "id": "details-summary",
+      "name": "DetailsSummary",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/details-summary",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "insertedText": "点击展开更多说明"
+      }
+    },
+    {
+      "id": "heading",
+      "name": "Heading",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/heading",
+      "status": "verified",
+      "evidence": {
+        "evidence": "<h2 id=\"abf28e7f-8d40-44fa-b92d-b8e5802a7c9e\" data-toc-id=\"abf28e7f-8d40-44fa-b92d-b8e5802a7c9e\" class=\"has-focus\">这是一个运行在本地的 <strong>Tiptap</strong> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a target=\""
+      }
+    },
+    {
+      "id": "blockquote",
+      "name": "引用块",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/blockquote",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2
+      }
+    },
+    {
+      "id": "document",
+      "name": "文档",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/document",
+      "status": "verified",
+      "evidence": {
+        "headingFound": 1
+      }
+    },
+    {
+      "id": "horizontal-rule",
+      "name": "横线",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/horizontal-rule",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2
+      }
+    },
+    {
+      "id": "paragraph",
+      "name": "段落",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/paragraph",
+      "status": "verified",
+      "evidence": {
+        "h1": 0,
+        "titleInP": true
+      }
+    },
+    {
+      "id": "hard-break",
+      "name": "硬换行",
+      "category": "text-blocks",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/hard-break",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2
+      }
+    },
+    {
+      "id": "list-kit",
+      "name": "List kit",
+      "category": "lists",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/list-kit",
+      "status": "verified",
+      "evidence": {
+        "selector": "ul li",
+        "before": 5,
+        "after": 6
+      }
+    },
+    {
+      "id": "bullet-list",
+      "name": "Bullet list",
+      "category": "lists",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/bullet-list",
+      "status": "verified",
+      "evidence": {
+        "selector": "ul li",
+        "before": 5,
+        "after": 6
+      }
+    },
+    {
+      "id": "task-list",
+      "name": "任务列表",
+      "category": "lists",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/task-list",
+      "status": "verified",
+      "evidence": {
+        "selector": ".ProseMirror ul[data-type=\"taskList\"] > li[data-checked]",
+        "before": 3,
+        "after": 4,
+        "checkboxes": 4
+      }
+    },
+    {
+      "id": "task-item",
+      "name": "任务项",
+      "category": "lists",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/task-item",
+      "status": "verified",
+      "evidence": {
+        "selector": ".ProseMirror ul[data-type=\"taskList\"] > li[data-checked]",
+        "before": 3,
+        "after": 4,
+        "checkboxes": 4
+      }
+    },
+    {
+      "id": "ordered-list",
+      "name": "有序列表",
+      "category": "lists",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/ordered-list",
+      "status": "verified",
+      "evidence": {
+        "selector": "ol li",
+        "before": 2,
+        "after": 3
+      }
+    },
+    {
+      "id": "mathematics",
+      "name": "Mathematics",
+      "category": "mathematics",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/mathematics",
+      "status": "verified",
+      "evidence": {
+        "before": 2,
+        "after": 3,
+        "katex": 3
+      }
+    },
+    {
+      "id": "twitch",
+      "name": "Twitch",
+      "category": "media",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/twitch",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2
+      }
+    },
+    {
+      "id": "youtube",
+      "name": "YouTube",
+      "category": "media",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/youtube",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2
+      }
+    },
+    {
+      "id": "audio",
+      "name": "音频",
+      "category": "media",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/audio",
+      "status": "verified",
+      "evidence": {
+        "before": 0,
+        "after": 1
+      }
+    },
+    {
+      "id": "emoji",
+      "name": "Emoji",
+      "category": "mentions",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/emoji",
+      "status": "verified",
+      "evidence": {
+        "text": "✨",
+        "html": "<span data-name=\"sparkles\" data-type=\"emoji\" contenteditable=\"false\">✨</span>"
+      }
+    },
+    {
+      "id": "mention",
+      "name": "提及",
+      "category": "mentions",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/mention",
+      "status": "verified",
+      "evidence": {
+        "text": "@林墨",
+        "html": "<span class=\"mention\" data-type=\"mention\" data-id=\"lin-mo\" data-label=\"林墨\" data-mention-suggestion-char=\"@\" contenteditable=\"false\">@林墨</span>"
+      }
+    },
+    {
+      "id": "drag-handle-react",
+      "name": "Drag handle React",
+      "category": "menus",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/drag-handle-react",
+      "status": "verified",
+      "evidence": {
+        "toast": "将鼠标移到段落左侧的 ⋮⋮ 手柄并拖拽，即可重排块级节点",
+        "handle": {
+          "x": 369,
+          "y": 378.75,
+          "width": 24,
+          "height": 28
+        }
+      }
+    },
+    {
+      "id": "bubble-menu",
+      "name": "弹出菜单",
+      "category": "menus",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/bubble-menu",
+      "status": "verified",
+      "evidence": {
+        "style": {
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        "width": 245,
+        "height": 39
+      }
+    },
+    {
+      "id": "drag-handle-vue",
+      "name": "拖拽句柄 Vue",
+      "category": "menus",
+      "implementation": "reference",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/drag-handle-vue",
+      "status": "reference-equivalent",
+      "evidence": {
+        "toast": "工作台运行 React 绑定，拖拽手柄行为与 Vue 版本一致",
+        "handle": {
+          "x": 369,
+          "y": 378.75,
+          "width": 24,
+          "height": 28
+        }
+      }
+    },
+    {
+      "id": "drag-handle",
+      "name": "拖拽手柄",
+      "category": "menus",
+      "implementation": "reference",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/drag-handle",
+      "status": "reference-equivalent",
+      "evidence": {
+        "toast": "将鼠标移到段落左侧的 ⋮⋮ 手柄并拖拽，即可重排块级节点",
+        "handle": {
+          "x": 369,
+          "y": 378.75,
+          "width": 24,
+          "height": 28
+        }
+      }
+    },
+    {
+      "id": "floating-menu",
+      "name": "浮动菜单",
+      "category": "menus",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/floatingmenu",
+      "status": "verified",
+      "evidence": {
+        "style": {
+          "display": "flex",
+          "visibility": "visible",
+          "opacity": "1"
+        },
+        "width": 180,
+        "height": 39
+      }
+    },
+    {
+      "id": "dropcursor",
+      "name": "Dropcursor",
+      "category": "cursor",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/dropcursor",
+      "status": "verified",
+      "evidence": {
+        "extension": "dropCursor",
+        "toast": "拖拽块或图片时，蓝色插入指示线来自 Dropcursor"
+      }
+    },
+    {
+      "id": "gapcursor",
+      "name": "Gapcursor",
+      "category": "cursor",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/gapcursor",
+      "status": "verified",
+      "evidence": {
+        "extension": "gapCursor",
+        "gapDom": 1
+      }
+    },
+    {
+      "id": "placeholder",
+      "name": "占位符",
+      "category": "writing",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/placeholder",
+      "status": "verified",
+      "evidence": {
+        "placeholder": "开始写作，或从左侧功能图谱插入一个富内容模块…",
+        "className": "is-empty is-editor-empty has-focus",
+        "text": "林墨 · 设计陈曦 · 前端周屿 · 内容"
+      }
+    },
+    {
+      "id": "undo-redo",
+      "name": "撤销/重做",
+      "category": "writing",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/undo-redo",
+      "status": "verified",
+      "evidence": {
+        "marker": "撤销重做审计标记",
+        "undoWorked": true,
+        "redoWorked": true
+      }
+    },
+    {
+      "id": "find-replace",
+      "name": "查找和替换",
+      "category": "writing",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/find-and-replace",
+      "status": "verified",
+      "evidence": {
+        "countText": "5 个结果",
+        "replaced": true
+      }
+    },
+    {
+      "id": "invisible-characters",
+      "name": "隐形字符",
+      "category": "writing",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/invisiblecharacters",
+      "status": "verified",
+      "evidence": {
+        "before": 0,
+        "after": 90
+      }
+    },
+    {
+      "id": "unique-id",
+      "name": "Unique ID",
+      "category": "document-helpers",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/uniqueid",
+      "status": "verified",
+      "evidence": {
+        "total": 33,
+        "withId": 33,
+        "dom": 40
+      }
+    },
+    {
+      "id": "trailing-node",
+      "name": "尾节点",
+      "category": "document-helpers",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/trailing-node",
+      "status": "verified",
+      "evidence": {
+        "lastType": "paragraph",
+        "lastTag": "P"
+      }
+    },
+    {
+      "id": "table-of-contents",
+      "name": "目录",
+      "category": "document-helpers",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/table-of-contents",
+      "status": "verified",
+      "evidence": {
+        "before": 6,
+        "after": 7,
+        "tocHeading": 1,
+        "listItems": 10
+      }
+    },
+    {
+      "id": "file-handler",
+      "name": "文件处理器",
+      "category": "clipboard",
+      "implementation": "full",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/filehandler",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "fileName": "audit-file-handler.png",
+        "srcPrefix": "data:image/png;base64,iVBORw0KGg"
+      }
+    },
+    {
+      "id": "paste-handler",
+      "name": "粘贴处理程序",
+      "category": "clipboard",
+      "implementation": "local",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/paste-handler",
+      "status": "local-substitute",
+      "evidence": {
+        "previewPreview": "<p>\n  </p><h3>外部复制内容</h3>\n  <p>来自 Google Docs / Word 的 <strong>加粗</strong> 与 <em>斜体</em> 会被规范化为 strong 与 em。</p>\n  \n  <a>恶意链接会被移除 href</a>\n ",
+        "inserted": true
+      }
+    },
+    {
+      "id": "collaboration-caret",
+      "name": "协作光标",
+      "category": "collaboration",
+      "implementation": "local",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/collaboration-caret",
+      "status": "local-substitute",
+      "evidence": {
+        "dom": 3,
+        "beforePeers": [
+          0.18,
+          0.52,
+          0.79
+        ],
+        "afterPeers": [
+          0.24,
+          0.5800000000000001,
+          0.8500000000000001
+        ],
+        "names": [
+          "林墨 · 设计",
+          "陈曦 · 前端",
+          "周屿 · 内容"
+        ]
+      }
+    },
+    {
+      "id": "markdown",
+      "name": "Markdown",
+      "category": "markdown",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/markdown",
+      "status": "verified",
+      "evidence": {
+        "panelOpen": true,
+        "active": "MD",
+        "preview": "# :sparkles: Tiptap 编辑器功能图谱\n\n这是一个运行在本地的 **Tiptap** 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 [Tiptap 官网](https://tiptap.dev)，或直接编辑这段文字开始体验。\n\n**粗体**、*斜体*、<u>下划线</u>、~~删除线~~、`inlineCode()`、==高亮文本==、H2O、x2、漢字、:rocket:，以及 [@ id=\"lin-mo\" label=\"林墨\""
+      }
+    },
+    {
+      "id": "snapshot",
+      "name": "快照",
+      "category": "snapshots",
+      "implementation": "local",
+      "official": true,
+      "docs": "https://tiptap.zhcndoc.com/collaboration/documents/snapshot",
+      "status": "local-substitute",
+      "evidence": {
+        "snapshots": 1,
+        "markerFound": true,
+        "diffAddedNodes": 1,
+        "diffPreview": "✨ Tiptap 编辑器功能图谱\n这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验。\n粗体、斜体、下划线、删"
+      }
+    },
+    {
+      "id": "code-block",
+      "name": "CodeBlockLowlight",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/code-block",
+      "status": "verified",
+      "evidence": {
+        "evidence": "<pre data-id=\"cba274f6-4451-4964-8982-3593195a289f\" class=\"has-focus\"><code class=\"language-javascript\">这是一个运行在本地的 <span class=\"hljs-title class_\">Tiptap</span> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <span class=\"hljs-title class_\">Tiptap</"
+      }
+    },
+    {
+      "id": "link",
+      "name": "Link",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/link",
+      "status": "verified",
+      "evidence": {
+        "evidence": "<a target=\"_blank\" rel=\"noopener noreferrer nofollow\" class=\"editor-link\" href=\"https://example.com/audit-link\">可探索</a>"
+      }
+    },
+    {
+      "id": "image",
+      "name": "Image",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/image",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2,
+        "fileName": "audit-image.png",
+        "srcPrefix": "data:image/png;base64,iVBORw0KGg"
+      }
+    },
+    {
+      "id": "table",
+      "name": "TableKit",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/table",
+      "status": "verified",
+      "evidence": {
+        "before": 1,
+        "after": 2
+      }
+    },
+    {
+      "id": "underline",
+      "name": "Underline",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/underline",
+      "status": "verified",
+      "evidence": {
+        "selector": "u",
+        "evidence": "<u>可探索</u>"
+      }
+    },
+    {
+      "id": "strike",
+      "name": "Strike",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/strike",
+      "status": "verified",
+      "evidence": {
+        "selector": "s",
+        "evidence": "<s>可探索</s>"
+      }
+    },
+    {
+      "id": "inline-code",
+      "name": "Code",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/code",
+      "status": "verified",
+      "evidence": {
+        "selector": "code",
+        "evidence": "<code>可探索</code>"
+      }
+    },
+    {
+      "id": "subscript",
+      "name": "Subscript",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/marks/subscript",
+      "status": "verified",
+      "evidence": {
+        "selector": "sub",
+        "evidence": "<sub>可探索</sub>"
+      }
+    },
+    {
+      "id": "character-count",
+      "name": "CharacterCount",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/character-count",
+      "status": "verified",
+      "evidence": {
+        "toast": "当前文档：1130 字符 / 723 词，上限 20,000 字符",
+        "storage": {
+          "characters": 1130,
+          "words": 99
+        }
+      }
+    },
+    {
+      "id": "typography",
+      "name": "Typography",
+      "category": "core",
+      "implementation": "full",
+      "official": false,
+      "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/typography",
+      "status": "verified",
+      "evidence": {
+        "transformedTail": "kdown、HTML、DOCX 的导入，以及 Markdown、HTML、JSON、DOCX 的导出。所有转\n\n© — …换均在浏览器本地完成，不上传任何内容。",
+        "toast": "Typography 已启用：输入 --、...、(c)、(r)、(tm) 会智能替换为排版符号"
+      }
+    }
+  ]
+}

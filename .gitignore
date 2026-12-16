@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.tmp/
+.env
+.env.*
+*.log
+_target_urls.txt
+.DS_Store
+Thumbs.db
