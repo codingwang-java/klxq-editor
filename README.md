@@ -9,8 +9,9 @@
 ```bash
 npm install
 npm run dev       # http://127.0.0.1:4300
-npm run build     # tsc --noEmit && vite build
-npm run preview   # 预览 dist/，默认同样在 4300
+npm run build       # tsc --noEmit && vite build
+npm run build:lib   # 构建 React 组件库到 dist-lib/
+npm run preview     # 预览 dist/，默认同样在 4300
 npm run typecheck
 ```
 
@@ -25,6 +26,66 @@ $env:TMP = (Join-Path (Get-Location) '.tmp')
 $env:TEMP = $env:TMP
 npm run build
 ```
+
+## 作为 React 组件库使用
+
+本仓库同时打包为 React 组件库 `@codingwang-java/tiptap-reverse-atlas`（当前版本 `1.0.0`，发布在 GitHub Packages）。组件自带编辑器所需依赖与样式，宿主项目只需要提供 React 18 及以上版本。已在独立 Vite + React 19 项目中验证 tarball 安装、构建、浏览器运行、`onChange`/`onReady` 回调和 `localStorage` 持久化，并在 `moduleResolution: NodeNext` 下通过类型检查。
+
+### 安装
+
+包当前发布到 GitHub Packages（私有仓库包）。在现有 React 项目的 `.npmrc` 中配置 registry 和具备 `read:packages` 权限的 GitHub token：
+
+```ini
+@codingwang-java:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+```
+
+然后安装（React 18 及以上）：
+
+```bash
+npm install @codingwang-java/tiptap-reverse-atlas@1.0.0 react react-dom
+```
+
+也可以直接使用本地打包产物：`npm run build:lib && npm pack`，再把生成的 `codingwang-java-tiptap-reverse-atlas-*.tgz` 安装到宿主项目。
+
+### 最小用法
+
+```tsx
+import { TiptapAtlas } from '@codingwang-java/tiptap-reverse-atlas'
+import '@codingwang-java/tiptap-reverse-atlas/style.css'
+
+export function EditorPage() {
+  return (
+    <TiptapAtlas
+      height={720}
+      storageKeyPrefix="my-project-editor"
+      defaultTitle="项目文档"
+      onChange={({ html, json, text }) => {
+        console.log(html, json, text)
+      }}
+      onReady={(editor) => {
+        console.log('editor ready', editor)
+      }}
+    />
+  )
+}
+```
+
+组件只在浏览器端运行（依赖 DOM、`localStorage` 和 `matchMedia`）；在 Next.js App Router 中请放入带 `'use client'` 的客户端组件，或使用 `dynamic(..., { ssr: false })` 加载。
+
+样式文件已经全部限定在 `.tiptap-atlas-root` 内（包括 KaTeX 样式），不会修改宿主页面的 `body` 或全局元素样式。
+
+| Prop | 默认值 | 说明 |
+| --- | --- | --- |
+| `height` | `'100vh'` | 工作台高度，数字按像素处理，可传任意 CSS 高度；也可以放在带固定高度的父容器中并传 `'100%'` |
+| `initialContent` | 内置示例文档 | 当没有已保存内容时使用的初始 HTML 或 Tiptap JSON |
+| `storageKeyPrefix` | `'tiptap-atlas'` | 文档、标题、快照、评论的 localStorage key 前缀；同一页面展示多个实例时请传不同值 |
+| `defaultTitle` | `'Tiptap 全功能逆向笔记'` | 没有已保存标题时的默认标题 |
+| `className` / `style` | — | 外层 `.tiptap-atlas-root` 的类名与内联样式；`style.height` 会覆盖 `height` |
+| `onChange` | — | 文档变化时回调 `{ html, json, text }` |
+| `onReady` | — | 编辑器实例创建后回调 Tiptap `Editor` |
+
+除组件外，入口还导出 `editorExtensions`、`editorProps`、`setTocListener` 和 `INITIAL_CONTENT`，方便已有项目做无壳的 headless 集成。构建命令为 `npm run build:lib`，产物位于 `dist-lib/`（ESM、CJS、类型声明与 `style.css`）。
 
 ## 功能规模
 

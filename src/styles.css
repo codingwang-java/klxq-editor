@@ -34,6 +34,18 @@
   box-sizing: border-box;
 }
 
+/* Component boundary. The library build prefixes all other selectors with this class. */
+.tiptap-atlas-root {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  isolation: isolate;
+  text-align: left;
+  line-height: normal;
+  letter-spacing: normal;
+}
+
 html,
 body,
 #root {
@@ -91,7 +103,7 @@ button:disabled {
 .app-shell {
   display: flex;
   flex-direction: column;
-  height: 100vh;
+  height: 100%;
   overflow: hidden;
   background: var(--canvas);
 }

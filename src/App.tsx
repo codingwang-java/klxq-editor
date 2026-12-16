@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import type { ChangeEvent, ReactNode } from 'react'
+import type { ChangeEvent, CSSProperties, ReactNode } from 'react'
 import { EditorContent, useEditor } from '@tiptap/react'
 import type { Editor, JSONContent } from '@tiptap/core'
 import { BubbleMenu, FloatingMenu } from '@tiptap/react/menus'
@@ -126,11 +126,41 @@ type Revision = {
   status: 'pending' | 'accepted' | 'rejected'
 }
 
-const STORAGE_KEY = {
-  doc: 'tiptap-atlas-doc-v2',
-  title: 'tiptap-atlas-title-v2',
-  snapshots: 'tiptap-atlas-snapshots-v2',
-  comments: 'tiptap-atlas-comments-v2',
+export type TiptapAtlasChange = {
+  html: string
+  json: JSONContent
+  text: string
+}
+
+export type TiptapAtlasProps = {
+  /** Extra class name for the component's outer wrapper. */
+  className?: string
+  /** Extra inline styles for the outer wrapper. `height` is applied before `style`, so `style.height` wins. */
+  style?: CSSProperties
+  /** Height of the editor workbench. Accepts a number (pixels) or any CSS height. Defaults to `100vh`. */
+  height?: number | string
+  /** Initial document used when no saved document exists for `storageKeyPrefix`. Defaults to the built-in demo document. */
+  initialContent?: string | JSONContent
+  /** Prefix used for the workbench's localStorage keys. Defaults to `tiptap-atlas`. */
+  storageKeyPrefix?: string
+  /** Initial title when no saved title exists. */
+  defaultTitle?: string
+  /** Called whenever the document changes. */
+  onChange?: (change: TiptapAtlasChange) => void
+  /** Called once the Tiptap editor instance is ready. */
+  onReady?: (editor: Editor) => void
+}
+
+const DEFAULT_STORAGE_PREFIX = 'tiptap-atlas'
+
+function buildStorageKey(prefix: string) {
+  const normalized = prefix.trim().replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '') || DEFAULT_STORAGE_PREFIX
+  return {
+    doc: `${normalized}-doc-v2`,
+    title: `${normalized}-title-v2`,
+    snapshots: `${normalized}-snapshots-v2`,
+    comments: `${normalized}-comments-v2`,
+  }
 }
 
 function readStored<T>(key: string, fallback: T): T {
@@ -344,11 +374,21 @@ function BackdropModal({
   )
 }
 
-export default function App() {
-  const [initialContent] = useState(() => readStoredText(STORAGE_KEY.doc, INITIAL_CONTENT))
-  const [title, setTitle] = useState(() => readStoredText(STORAGE_KEY.title, 'Tiptap 全功能逆向笔记'))
-  const [snapshots, setSnapshots] = useState<Snapshot[]>(() => readStored<Snapshot[]>(STORAGE_KEY.snapshots, []))
-  const [comments, setComments] = useState<CommentThread[]>(() => readStored<CommentThread[]>(STORAGE_KEY.comments, []))
+export default function TiptapAtlas({
+  className = '',
+  style,
+  height = '100vh',
+  initialContent: initialContentProp = INITIAL_CONTENT,
+  storageKeyPrefix = DEFAULT_STORAGE_PREFIX,
+  defaultTitle = 'Tiptap 全功能逆向笔记',
+  onChange,
+  onReady,
+}: TiptapAtlasProps = {}) {
+  const [storageKey] = useState(() => buildStorageKey(storageKeyPrefix))
+  const [initialContent] = useState<string | JSONContent>(() => readStoredText(storageKey.doc, '') || initialContentProp)
+  const [title, setTitle] = useState(() => readStoredText(storageKey.title, defaultTitle))
+  const [snapshots, setSnapshots] = useState<Snapshot[]>(() => readStored<Snapshot[]>(storageKey.snapshots, []))
+  const [comments, setComments] = useState<CommentThread[]>(() => readStored<CommentThread[]>(storageKey.comments, []))
   const [revisions, setRevisions] = useState<Revision[]>([])
   const [outline, setOutline] = useState<TocItem[]>([])
   const [selectedFeatureId, setSelectedFeatureId] = useState('document')
@@ -378,6 +418,10 @@ export default function App() {
   const saveTimer = useRef<number | null>(null)
   const collabTimer = useRef<number | null>(null)
   const fileInputRef = useRef<HTMLInputElement>(null)
+  const onChangeRef = useRef(onChange)
+  const onReadyRef = useRef(onReady)
+  onChangeRef.current = onChange
+  onReadyRef.current = onReady
 
   const showToast = useCallback((message: string) => {
     setToast({ id: Date.now(), message })
@@ -394,15 +438,23 @@ export default function App() {
       setTocListener((items) => {
         if (items.length) setOutline(items)
       })
+      onReadyRef.current?.(current)
     },
     onUpdate: ({ editor: current }) => {
+      if (onChangeRef.current) {
+        onChangeRef.current({
+          html: current.getHTML(),
+          json: current.getJSON(),
+          text: current.getText(),
+        })
+      }
       setUiTick((tick) => tick + 1)
       setOutline(deriveOutline(current))
       setSaveState('saving')
       if (saveTimer.current) window.clearTimeout(saveTimer.current)
       saveTimer.current = window.setTimeout(() => {
         try {
-          window.localStorage.setItem(STORAGE_KEY.doc, current.getHTML())
+          window.localStorage.setItem(storageKey.doc, current.getHTML())
         } catch {
           // Local storage can be unavailable in privacy mode; the editor still works.
         }
@@ -423,7 +475,7 @@ export default function App() {
 
   useEffect(() => {
     try {
-      window.localStorage.setItem(STORAGE_KEY.title, title)
+      window.localStorage.setItem(storageKey.title, title)
     } catch {
       // Ignore storage failures.
     }
@@ -431,7 +483,7 @@ export default function App() {
 
   useEffect(() => {
     try {
-      window.localStorage.setItem(STORAGE_KEY.snapshots, JSON.stringify(snapshots))
+      window.localStorage.setItem(storageKey.snapshots, JSON.stringify(snapshots))
     } catch {
       // Ignore storage failures.
     }
@@ -439,7 +491,7 @@ export default function App() {
 
   useEffect(() => {
     try {
-      window.localStorage.setItem(STORAGE_KEY.comments, JSON.stringify(comments))
+      window.localStorage.setItem(storageKey.comments, JSON.stringify(comments))
     } catch {
       // Ignore storage failures.
     }
@@ -737,8 +789,8 @@ export default function App() {
   const resetDocument = () => {
     if (!editor) return
     if (!window.confirm('确定要将文档恢复为初始示例吗？当前本地内容会被覆盖（但快照仍保留）。')) return
-    editor.chain().focus().setContent(INITIAL_CONTENT, { emitUpdate: true }).run()
-    setTitle('Tiptap 全功能逆向笔记')
+    editor.chain().focus().setContent(initialContentProp, { emitUpdate: true }).run()
+    setTitle(defaultTitle)
     setRevisions([])
     setActiveCommentId(null)
     showToast('已恢复初始示例文档')
@@ -1020,6 +1072,11 @@ export default function App() {
   }
 
   return (
+    <div
+      className={className ? `tiptap-atlas-root ${className}` : 'tiptap-atlas-root'}
+      style={{ height: typeof height === 'number' ? `${height}px` : height, ...style }}
+      data-tiptap-atlas=""
+    >
     <div className={`app-shell ${zenMode ? 'is-zen' : ''} ${pageView ? 'is-page-view' : ''} ${leftOpen ? 'left-open' : ''} ${rightOpen ? 'right-open' : ''}`} data-editor-version={uiTick}>
       <header className="topbar">
         <div className="topbar__left">
@@ -1723,6 +1780,7 @@ export default function App() {
         aria-label="插入图片文件"
       />
       <div className="left-scrim" onClick={() => setLeftOpen(false)} />
+    </div>
     </div>
   )
 }

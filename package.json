@@ -1,22 +1,63 @@
 {
-  "name": "tiptap-reverse-atlas",
+  "name": "@codingwang-java/tiptap-reverse-atlas",
   "version": "1.0.0",
-  "description": "A local feature-complete atlas / reverse-engineering workbench for the Tiptap editor.",
+  "description": "A React component library and feature-complete workbench for the Tiptap editor.",
+  "main": "./dist-lib/index.cjs",
+  "module": "./dist-lib/index.js",
+  "types": "./dist-lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist-lib/index.d.ts",
+      "import": "./dist-lib/index.js",
+      "require": "./dist-lib/index.cjs"
+    },
+    "./style.css": "./dist-lib/style.css",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist-lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": [
+    "**/*.css"
+  ],
   "scripts": {
     "dev": "vite --host 127.0.0.1 --port 4300",
     "build": "tsc --noEmit && vite build",
+    "build:lib": "vite build --config vite.config.lib.ts && tsc -p tsconfig.lib.json && node scripts/fix-library-dts.mjs",
     "preview": "vite preview --host 127.0.0.1 --port 4300",
-    "typecheck": "tsc --noEmit"
+    "preview:lib": "vite preview --host 127.0.0.1 --port 4301 --outDir dist-lib",
+    "typecheck": "tsc --noEmit",
+    "prepack": "npm run build:lib"
   },
   "keywords": [
     "tiptap",
     "prosemirror",
     "editor",
+    "react",
+    "component-library",
     "reverse-engineering"
   ],
-  "author": "",
+  "author": "codingwang-java",
   "license": "MIT",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/codingwang-java/tiptap-reverse-atlas.git"
+  },
+  "homepage": "https://github.com/codingwang-java/tiptap-reverse-atlas#readme",
+  "bugs": {
+    "url": "https://github.com/codingwang-java/tiptap-reverse-atlas/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "restricted"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
   "devDependencies": {
     "@types/node": "^24.0.0",
     "@types/react": "^19.0.0",
@@ -24,6 +65,9 @@
     "@types/turndown": "^5.0.5",
     "@vitejs/plugin-react": "^5.0.0",
     "playwright-core": "^1.55.0",
+    "postcss": "^8.5.35",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
     "typescript": "^5.8.0",
     "vite": "^7.0.0"
   },
@@ -35,7 +79,6 @@
     "@tiptap/extension-character-count": "^3.35.2",
     "@tiptap/extension-code-block-lowlight": "^3.35.2",
     "@tiptap/extension-collaboration": "^3.35.2",
-    "@tiptap/extension-collaboration-cursor": "^2.26.2",
     "@tiptap/extension-details": "^3.35.2",
     "@tiptap/extension-drag-handle": "^3.35.2",
     "@tiptap/extension-drag-handle-react": "^3.35.2",
@@ -78,8 +121,6 @@
     "mammoth": "^1.13.1",
     "marked": "^16.0.0",
     "mermaid": "^12.4.1",
-    "react": "^19.3.1",
-    "react-dom": "^19.3.1",
     "turndown": "^7.2.5",
     "y-prosemirror": "^1.3.7",
     "y-protocols": "^1.0.7",
