@@ -33,7 +33,7 @@ npm run build
 
 ### 安装
 
-包当前发布到 GitHub Packages（私有仓库包）。在现有 React 项目的 `.npmrc` 中配置 registry 和具备 `read:packages` 权限的 GitHub token：
+仓库已公开；包发布到 GitHub Packages。该 npm 注册表即使对公开包也要求认证，个人账号首次发布时包默认私有；如需公开包页面，请在 Package settings → Danger Zone 中调整可见性。在现有 React 项目的 `.npmrc` 中配置 registry 和具备 `read:packages` 权限的 GitHub token：
 
 ```ini
 @codingwang-java:registry=https://npm.pkg.github.com
