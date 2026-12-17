@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T17:09:12.256Z",
+  "generatedAt": "2026-12-17T01:21:07.335Z",
   "url": "http://127.0.0.1:4173/",
   "total": 68,
   "counts": {
@@ -24,7 +24,7 @@
       "docs": "https://tiptap.zhcndoc.com/ai/ai-toolkit/client/overview",
       "status": "local-substitute",
       "evidence": {
-        "resultPreview": "执行检查清单\n☐ 确认目标、范围与验收标准\n☐ 核对关键数据",
+        "resultPreview": "执行检查清单\n☐ 确认目标、范围与验收标准\n☐",
         "paragraphsBefore": 38,
         "paragraphsAfter": 45
       }
@@ -39,7 +39,7 @@
       "status": "local-substitute",
       "evidence": {
         "quote": "可探索",
-        "cardPreview": "我\n我\n12/17 01:07:51\n进行中\n“可探索”\n\n浏览器逐项审计评论\n\n解决\n删除",
+        "cardPreview": "我\n我\n12/17 09:19:46\n进行中\n“可探索”\n\n浏览器逐项审计评论\n\n解决\n删除",
         "marksBefore": 1,
         "marksAfter": 2
       }
@@ -69,7 +69,7 @@
         "snapshots": 1,
         "markerFound": true,
         "diffAddedNodes": 1,
-        "diffPreview": "✨ Tiptap 编辑器功能图谱\n这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验。\n粗体、斜体、下划线、删"
+        "diffPreview": "✨ KLXQ Editor 功能图谱\nKLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验"
       }
     },
     {
@@ -84,7 +84,7 @@
         "snapshots": 1,
         "markerFound": true,
         "diffAddedNodes": 1,
-        "diffPreview": "✨ Tiptap 编辑器功能图谱\n这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验。\n粗体、斜体、下划线、删"
+        "diffPreview": "✨ KLXQ Editor 功能图谱\nKLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验"
       }
     },
     {
@@ -100,9 +100,9 @@
           "导出当前文档",
           "导入文件替换"
         ],
-        "filename": "Tiptap 全功能逆向笔记.md",
-        "bytes": 4859,
-        "head": "# :sparkles: Tiptap 编辑器功能图谱\n\n这是一个运行在本地的 **Tiptap** 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可"
+        "filename": "KLXQ Editor 文档.md",
+        "bytes": 4862,
+        "head": "# :sparkles: KLXQ Editor 功能图谱\n\n**KLXQ Editor** 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散"
       }
     },
     {
@@ -274,7 +274,7 @@
       "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/textalign",
       "status": "verified",
       "evidence": {
-        "evidence": "<p data-id=\"747f2c8b-9677-4126-954e-b497eacd29e8\" class=\"has-focus\" style=\"text-align: center;\">这是一个运行在本地的 <strong>Tiptap</strong> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a target=\"_blank\" rel=\"noopen"
+        "evidence": "<p data-id=\"70dc6262-713f-45b9-bd29-83d6cbe4fd99\" class=\"has-focus\" style=\"text-align: center;\"><strong>KLXQ Editor</strong> 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a target=\"_blank\" "
       }
     },
     {
@@ -340,7 +340,7 @@
       "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/heading",
       "status": "verified",
       "evidence": {
-        "evidence": "<h2 id=\"e7122c1a-c77e-49c8-a4d0-a14b2c4d401c\" data-toc-id=\"e7122c1a-c77e-49c8-a4d0-a14b2c4d401c\" class=\"has-focus\">这是一个运行在本地的 <strong>Tiptap</strong> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a target=\""
+        "evidence": "<h2 id=\"023b01a5-71b6-4516-a9af-c958cbd02990\" data-toc-id=\"023b01a5-71b6-4516-a9af-c958cbd02990\" class=\"has-focus\"><strong>KLXQ Editor</strong> 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 "
       }
     },
     {
@@ -711,7 +711,7 @@
       "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/find-and-replace",
       "status": "verified",
       "evidence": {
-        "countText": "5 个结果",
+        "countText": "3 个结果",
         "replaced": true
       }
     },
@@ -725,7 +725,7 @@
       "status": "verified",
       "evidence": {
         "before": 0,
-        "after": 90
+        "after": 93
       }
     },
     {
@@ -836,7 +836,7 @@
       "evidence": {
         "panelOpen": true,
         "active": "MD",
-        "preview": "# :sparkles: Tiptap 编辑器功能图谱\n\n这是一个运行在本地的 **Tiptap** 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 [Tiptap 官网](https://tiptap.dev)，或直接编辑这段文字开始体验。\n\n**粗体**、*斜体*、<u>下划线</u>、~~删除线~~、`inlineCode()`、==高亮文本==、H2O、x2、漢字、:rocket:，以及 [@ id=\"lin-mo\" label=\"林墨\""
+        "preview": "# :sparkles: KLXQ Editor 功能图谱\n\n**KLXQ Editor** 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 [Tiptap 官网](https://tiptap.dev)，或直接编辑这段文字开始体验。\n\n**粗体**、*斜体*、<u>下划线</u>、~~删除线~~、`inlineCode()`、==高亮文本==、H2O、x2、漢字、:rocket:，以及 [@ id=\"lin-m"
       }
     },
     {
@@ -851,7 +851,7 @@
         "snapshots": 1,
         "markerFound": true,
         "diffAddedNodes": 1,
-        "diffPreview": "✨ Tiptap 编辑器功能图谱\n这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验。\n粗体、斜体、下划线、删"
+        "diffPreview": "✨ KLXQ Editor 功能图谱\nKLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 Tiptap 官网，或直接编辑这段文字开始体验"
       }
     },
     {
@@ -863,7 +863,7 @@
       "docs": "https://tiptap.zhcndoc.com/editor/extensions/nodes/code-block",
       "status": "verified",
       "evidence": {
-        "evidence": "<pre data-id=\"9f40ce5c-b67b-49d3-94a0-199e5f3addfa\" class=\"has-focus\"><code class=\"language-javascript\">这是一个运行在本地的 <span class=\"hljs-title class_\">Tiptap</span> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <span class=\"hljs-title class_\">Tiptap</"
+        "evidence": "<pre data-id=\"ffb07203-e9bf-4656-abde-42d6f701cdd1\" class=\"has-focus\"><code class=\"language-javascript\"><span class=\"hljs-variable constant_\">KLXQ</span> <span class=\"hljs-title class_\">Editor</span> 是一个运行在本地的 <span class=\"hljs-title class_\">Tiptap</span> 全功能编"
       }
     },
     {
@@ -967,10 +967,10 @@
       "docs": "https://tiptap.zhcndoc.com/editor/extensions/functionality/character-count",
       "status": "verified",
       "evidence": {
-        "toast": "当前文档：1130 字符 / 723 词，上限 20,000 字符",
+        "toast": "当前文档：1141 字符 / 722 词，上限 20,000 字符",
         "storage": {
-          "characters": 1130,
-          "words": 99
+          "characters": 1141,
+          "words": 102
         }
       }
     },

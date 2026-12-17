@@ -66,17 +66,17 @@ function isInsideKeyframes(rule) {
   return false
 }
 
-export function scopeAtlasCss(options = {}) {
-  const rootSelector = `.${options.rootClass || 'tiptap-atlas-root'}`
+export function scopeKlxqCss(options = {}) {
+  const rootSelector = `.${options.rootClass || 'klxq-editor-root'}`
   return {
-    postcssPlugin: 'scope-tiptap-atlas-css',
+    postcssPlugin: 'scope-klxq-css',
     Once(root) {
       const keyframes = new Map()
       root.walkAtRules(/^(?:-\w+-)?keyframes$/i, (atRule) => {
         const name = atRule.params.trim()
         let scopedName = keyframes.get(name)
         if (!scopedName) {
-          scopedName = `tiptap-atlas-${name}`
+          scopedName = `klxq-editor-${name}`
           keyframes.set(name, scopedName)
         }
         atRule.params = scopedName
@@ -97,4 +97,4 @@ export function scopeAtlasCss(options = {}) {
     },
   }
 }
-scopeAtlasCss.postcss = true
+scopeKlxqCss.postcss = true

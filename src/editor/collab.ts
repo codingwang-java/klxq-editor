@@ -10,7 +10,7 @@ export interface CollabPeer {
   progress: number
 }
 
-const collabCaretKey = new PluginKey('atlasCollabCaret')
+const collabCaretKey = new PluginKey('klxqCollabCaret')
 
 function buildDecorations(doc: ProseMirrorNode, peers: CollabPeer[]): DecorationSet {
   const max = Math.max(1, doc.content.size - 1)
@@ -35,7 +35,7 @@ function buildDecorations(doc: ProseMirrorNode, peers: CollabPeer[]): Decoration
  * through the document without a backend, account or network connection.
  */
 export const CollabCaret = Extension.create<Record<string, never>, { peers: CollabPeer[] }>({
-  name: 'atlasCollabCaret',
+  name: 'klxqCollabCaret',
 
   addStorage() {
     return {
@@ -57,7 +57,7 @@ export const CollabCaret = Extension.create<Record<string, never>, { peers: Coll
             return buildDecorations(state.doc, extension.storage.peers)
           },
           apply(transaction: Transaction, _previous, _oldState, newState: EditorState) {
-            if (transaction.docChanged || transaction.getMeta('atlasCollabCaretUpdate')) {
+            if (transaction.docChanged || transaction.getMeta('klxqCollabCaretUpdate')) {
               return buildDecorations(newState.doc, extension.storage.peers)
             }
             return _previous

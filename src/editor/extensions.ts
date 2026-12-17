@@ -183,7 +183,7 @@ export const editorExtensions = [
 
 export const editorProps = {
   attributes: {
-    class: 'tiptap-atlas-editor',
+    class: 'klxq-editor-content',
     spellcheck: 'false',
   },
 }

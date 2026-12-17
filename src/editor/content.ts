@@ -33,8 +33,8 @@ const sampleSvg = `<svg xmlns="http://www.w3.org/2000/svg" width="840" height="2
 const sampleImage = `data:image/svg+xml;charset=utf-8,${encodeURIComponent(sampleSvg)}`
 
 export const INITIAL_CONTENT = `
-<h1><span data-type="emoji" data-name="sparkles">✨</span> Tiptap 编辑器功能图谱</h1>
-<p class="lead">这是一个运行在本地的 <strong>Tiptap</strong> 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a href="https://tiptap.dev" target="_blank" rel="noopener noreferrer nofollow">Tiptap 官网</a>，或直接编辑这段文字开始体验。</p>
+<h1><span data-type="emoji" data-name="sparkles">✨</span> KLXQ Editor 功能图谱</h1>
+<p class="lead"><strong>KLXQ Editor</strong> 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱中。了解 <a href="https://tiptap.dev" target="_blank" rel="noopener noreferrer nofollow">Tiptap 官网</a>，或直接编辑这段文字开始体验。</p>
 <p><strong>粗体</strong>、<em>斜体</em>、<u>下划线</u>、<s>删除线</s>、<code>inlineCode()</code>、<mark data-color="#c7f464" style="background-color: #c7f464; color: inherit">高亮文本</mark>、H<sub>2</sub>O、x<sup>2</sup>、<ruby>漢字<rt>かんじ</rt></ruby>、<span data-type="emoji" data-name="rocket">🚀</span>，以及 <span data-type="mention" data-id="lin-mo" data-label="林墨" data-mention-suggestion-char="@">@林墨</span>。输入 <code>@</code> 或 <code>:</code> 可以触发提及与表情建议。</p>
 <h2>1. 文档结构与块级能力</h2>
 <ul>
@@ -56,7 +56,7 @@ export const INITIAL_CONTENT = `
 export function greet(name) {
   return \`你好，\${name}！\`
 }
-console.log(greet('Tiptap'))</code></pre>
+console.log(greet('KLXQ'))</code></pre>
 <hr>
 <h2>2. 富媒体、嵌入与可交互内容</h2>
 <p>图像、视频、音频、图表、白板、分页符与数学公式都可以作为一等节点参与编辑。</p>

@@ -1,12 +1,12 @@
 import { defineConfig } from 'vite'
 import react from '@vitejs/plugin-react'
-import { scopeAtlasCss } from './scripts/postcss-scope-atlas-css.mjs'
+import { scopeKlxqCss } from './scripts/postcss-scope-klxq-css.mjs'
 
 export default defineConfig({
   plugins: [react()],
   css: {
     postcss: {
-      plugins: [scopeAtlasCss({ rootClass: 'tiptap-atlas-root' })],
+      plugins: [scopeKlxqCss({ rootClass: 'klxq-editor-root' })],
     },
   },
   build: {
@@ -15,7 +15,7 @@ export default defineConfig({
     cssCodeSplit: false,
     lib: {
       entry: 'src/lib.ts',
-      name: 'TiptapReverseAtlas',
+      name: 'KlxqEditor',
       formats: ['es', 'cjs'],
       fileName: (format) => (format === 'es' ? 'index.js' : 'index.cjs'),
       cssFileName: 'style',

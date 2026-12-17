@@ -1,6 +1,6 @@
-# Tiptap 全功能逆向图谱 / Feature Atlas
+# KLXQ Editor
 
-一个运行在本地的 Tiptap 全功能编辑器工作台：以「功能图谱」为导航，把 Tiptap 的扩展、节点、Mark、命令、Pro 模块行为和本地替代实现做成可运行、可检查、可编辑的桌面风格 Web UI。
+KLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑器工作台：以「功能图谱」为导航，把 Tiptap 的扩展、节点、Mark、命令、Pro 模块行为和本地替代实现做成可运行、可检查、可编辑的桌面风格 Web UI。
 
 > 不是 Tiptap 官方产品。源码、文档与包依赖版权归各自作者所有；本仓库是围绕公开文档、公开包行为和前端交互的实验性复刻。
 
@@ -29,7 +29,7 @@ npm run build
 
 ## 作为 React 组件库使用
 
-本仓库同时打包为 React 组件库 `@codingwang-java/tiptap-reverse-atlas`（当前版本 `1.0.0`，发布在 GitHub Packages）。组件自带编辑器所需依赖与样式，宿主项目只需要提供 React 18 及以上版本。已在独立 Vite + React 19 项目中验证 tarball 安装、构建、浏览器运行、`onChange`/`onReady` 回调和 `localStorage` 持久化，并在 `moduleResolution: NodeNext` 下通过类型检查。
+本仓库同时打包为 React 组件库 `@codingwang-java/klxq-editor`（当前版本 `1.0.0`，发布在 GitHub Packages）。组件自带编辑器所需依赖与样式，宿主项目只需要提供 React 18 及以上版本。已在独立 Vite + React 19 项目中验证 tarball 安装、构建、浏览器运行、`onChange`/`onReady` 回调和 `localStorage` 持久化，并在 `moduleResolution: NodeNext` 下通过类型检查。
 
 ### 安装
 
@@ -43,20 +43,20 @@ npm run build
 然后安装（React 18 及以上）：
 
 ```bash
-npm install @codingwang-java/tiptap-reverse-atlas@1.0.0 react react-dom
+npm install @codingwang-java/klxq-editor@1.0.0 react react-dom
 ```
 
-也可以直接使用本地打包产物：`npm run build:lib && npm pack`，再把生成的 `codingwang-java-tiptap-reverse-atlas-*.tgz` 安装到宿主项目。
+也可以直接使用本地打包产物：`npm run build:lib && npm pack`，再把生成的 `codingwang-java-klxq-editor-*.tgz` 安装到宿主项目。
 
 ### 最小用法
 
 ```tsx
-import { TiptapAtlas } from '@codingwang-java/tiptap-reverse-atlas'
-import '@codingwang-java/tiptap-reverse-atlas/style.css'
+import { KlxqEditor } from '@codingwang-java/klxq-editor'
+import '@codingwang-java/klxq-editor/style.css'
 
 export function EditorPage() {
   return (
-    <TiptapAtlas
+    <KlxqEditor
       height={720}
       storageKeyPrefix="my-project-editor"
       defaultTitle="项目文档"
@@ -73,15 +73,15 @@ export function EditorPage() {
 
 组件只在浏览器端运行（依赖 DOM、`localStorage` 和 `matchMedia`）；在 Next.js App Router 中请放入带 `'use client'` 的客户端组件，或使用 `dynamic(..., { ssr: false })` 加载。
 
-样式文件已经全部限定在 `.tiptap-atlas-root` 内（包括 KaTeX 样式），不会修改宿主页面的 `body` 或全局元素样式。
+样式文件已经全部限定在 `.klxq-editor-root` 内（包括 KaTeX 样式），不会修改宿主页面的 `body` 或全局元素样式。
 
 | Prop | 默认值 | 说明 |
 | --- | --- | --- |
 | `height` | `'100vh'` | 工作台高度，数字按像素处理，可传任意 CSS 高度；也可以放在带固定高度的父容器中并传 `'100%'` |
 | `initialContent` | 内置示例文档 | 当没有已保存内容时使用的初始 HTML 或 Tiptap JSON |
-| `storageKeyPrefix` | `'tiptap-atlas'` | 文档、标题、快照、评论的 localStorage key 前缀；同一页面展示多个实例时请传不同值 |
-| `defaultTitle` | `'Tiptap 全功能逆向笔记'` | 没有已保存标题时的默认标题 |
-| `className` / `style` | — | 外层 `.tiptap-atlas-root` 的类名与内联样式；`style.height` 会覆盖 `height` |
+| `storageKeyPrefix` | `'klxq-editor'` | 文档、标题、快照、评论的 localStorage key 前缀；同一页面展示多个实例时请传不同值 |
+| `defaultTitle` | `'KLXQ Editor 文档'` | 没有已保存标题时的默认标题 |
+| `className` / `style` | — | 外层 `.klxq-editor-root` 的类名与内联样式；`style.height` 会覆盖 `height` |
 | `onChange` | — | 文档变化时回调 `{ html, json, text }` |
 | `onReady` | — | 编辑器实例创建后回调 Tiptap `Editor` |
 

@@ -1,7 +1,7 @@
 {
-  "name": "@codingwang-java/tiptap-reverse-atlas",
+  "name": "@codingwang-java/klxq-editor",
   "version": "1.0.0",
-  "description": "A React component library and feature-complete workbench for the Tiptap editor.",
+  "description": "KLXQ Editor — a React component library and feature-complete workbench for the Tiptap editor.",
   "main": "./dist-lib/index.cjs",
   "module": "./dist-lib/index.js",
   "types": "./dist-lib/index.d.ts",
@@ -44,15 +44,15 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/codingwang-java/tiptap-reverse-atlas.git"
+    "url": "git+https://github.com/codingwang-java/klxq-editor.git"
   },
-  "homepage": "https://github.com/codingwang-java/tiptap-reverse-atlas#readme",
+  "homepage": "https://github.com/codingwang-java/klxq-editor#readme",
   "bugs": {
-    "url": "https://github.com/codingwang-java/tiptap-reverse-atlas/issues"
+    "url": "https://github.com/codingwang-java/klxq-editor/issues"
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com",
-    "access": "restricted"
+    "access": "public"
   },
   "peerDependencies": {
     "react": ">=18.0.0",

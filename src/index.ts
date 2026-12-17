@@ -1,5 +1,5 @@
-export { default as TiptapAtlas } from './App'
-export type { TiptapAtlasChange, TiptapAtlasProps } from './App'
+export { default as KlxqEditor } from './App'
+export type { KlxqEditorChange, KlxqEditorProps } from './App'
 export { editorExtensions, editorProps, setTocListener } from './editor/extensions'
 export type { TocItem } from './editor/extensions'
 export { INITIAL_CONTENT } from './editor/content'

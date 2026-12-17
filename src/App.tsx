@@ -126,13 +126,13 @@ type Revision = {
   status: 'pending' | 'accepted' | 'rejected'
 }
 
-export type TiptapAtlasChange = {
+export type KlxqEditorChange = {
   html: string
   json: JSONContent
   text: string
 }
 
-export type TiptapAtlasProps = {
+export type KlxqEditorProps = {
   /** Extra class name for the component's outer wrapper. */
   className?: string
   /** Extra inline styles for the outer wrapper. `height` is applied before `style`, so `style.height` wins. */
@@ -141,17 +141,17 @@ export type TiptapAtlasProps = {
   height?: number | string
   /** Initial document used when no saved document exists for `storageKeyPrefix`. Defaults to the built-in demo document. */
   initialContent?: string | JSONContent
-  /** Prefix used for the workbench's localStorage keys. Defaults to `tiptap-atlas`. */
+  /** Prefix used for the workbench's localStorage keys. Defaults to `klxq-editor`. */
   storageKeyPrefix?: string
   /** Initial title when no saved title exists. */
   defaultTitle?: string
   /** Called whenever the document changes. */
-  onChange?: (change: TiptapAtlasChange) => void
+  onChange?: (change: KlxqEditorChange) => void
   /** Called once the Tiptap editor instance is ready. */
   onReady?: (editor: Editor) => void
 }
 
-const DEFAULT_STORAGE_PREFIX = 'tiptap-atlas'
+const DEFAULT_STORAGE_PREFIX = 'klxq-editor'
 
 function buildStorageKey(prefix: string) {
   const normalized = prefix.trim().replace(/[^a-zA-Z0-9._-]+/g, '-').replace(/^-+|-+$/g, '') || DEFAULT_STORAGE_PREFIX
@@ -374,16 +374,16 @@ function BackdropModal({
   )
 }
 
-export default function TiptapAtlas({
+export default function KlxqEditor({
   className = '',
   style,
   height = '100vh',
   initialContent: initialContentProp = INITIAL_CONTENT,
   storageKeyPrefix = DEFAULT_STORAGE_PREFIX,
-  defaultTitle = 'Tiptap 全功能逆向笔记',
+  defaultTitle = 'KLXQ Editor 文档',
   onChange,
   onReady,
-}: TiptapAtlasProps = {}) {
+}: KlxqEditorProps = {}) {
   const [storageKey] = useState(() => buildStorageKey(storageKeyPrefix))
   const [initialContent] = useState<string | JSONContent>(() => readStoredText(storageKey.doc, '') || initialContentProp)
   const [title, setTitle] = useState(() => readStoredText(storageKey.title, defaultTitle))
@@ -500,12 +500,12 @@ export default function TiptapAtlas({
   useEffect(() => {
     if (!editor) return
     collabTimer.current = window.setInterval(() => {
-      const storage = (editor.storage as unknown as { atlasCollabCaret?: { peers: CollabPeer[] } }).atlasCollabCaret
+      const storage = (editor.storage as unknown as { klxqCollabCaret?: { peers: CollabPeer[] } }).klxqCollabCaret
       if (!storage) return
       storage.peers.forEach((peer) => {
         peer.progress = (peer.progress + 0.008 + Math.random() * 0.012) % 1
       })
-      const tr = editor.state.tr.setMeta('atlasCollabCaretUpdate', true)
+      const tr = editor.state.tr.setMeta('klxqCollabCaretUpdate', true)
       editor.view.dispatch(tr)
     }, 1800)
     return () => {
@@ -1011,12 +1011,12 @@ export default function TiptapAtlas({
         setPasteOpen(true)
         break
       case 'collaboration-caret': {
-        const storage = (editor.storage as unknown as { atlasCollabCaret?: { peers: CollabPeer[] } }).atlasCollabCaret
+        const storage = (editor.storage as unknown as { klxqCollabCaret?: { peers: CollabPeer[] } }).klxqCollabCaret
         if (storage) {
           storage.peers.forEach((peer) => {
             peer.progress = (peer.progress + 0.06) % 1
           })
-          editor.view.dispatch(editor.state.tr.setMeta('atlasCollabCaretUpdate', true))
+          editor.view.dispatch(editor.state.tr.setMeta('klxqCollabCaretUpdate', true))
         }
         showToast('协作光标模拟中：彩色光标定期移动，本地替代方案无需服务器')
         break
@@ -1073,9 +1073,9 @@ export default function TiptapAtlas({
 
   return (
     <div
-      className={className ? `tiptap-atlas-root ${className}` : 'tiptap-atlas-root'}
+      className={className ? `klxq-editor-root ${className}` : 'klxq-editor-root'}
       style={{ height: typeof height === 'number' ? `${height}px` : height, ...style }}
-      data-tiptap-atlas=""
+      data-klxq-editor=""
     >
     <div className={`app-shell ${zenMode ? 'is-zen' : ''} ${pageView ? 'is-page-view' : ''} ${leftOpen ? 'left-open' : ''} ${rightOpen ? 'right-open' : ''}`} data-editor-version={uiTick}>
       <header className="topbar">
@@ -1085,11 +1085,11 @@ export default function TiptapAtlas({
           </button>
           <div className="brand">
             <span className="brand__mark" aria-hidden="true">
-              T
+              K
             </span>
             <span className="brand__word">
-              <strong>Tiptap</strong>
-              <small>FEATURE ATLAS</small>
+              <strong>KLXQ</strong>
+              <small>EDITOR</small>
             </span>
           </div>
           <span className="topbar__divider" />

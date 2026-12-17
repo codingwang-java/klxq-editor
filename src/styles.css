@@ -35,7 +35,7 @@
 }
 
 /* Component boundary. The library build prefixes all other selectors with this class. */
-.tiptap-atlas-root {
+.klxq-editor-root {
   position: relative;
   width: 100%;
   min-width: 0;

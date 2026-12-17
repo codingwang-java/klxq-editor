@@ -1,7 +1,7 @@
 # 逐项功能验证报告
 
-- 验证对象：Tiptap 全功能逆向图谱（`tiptap-reverse-atlas`），http://127.0.0.1:4173/
-- 审计数据生成时间：2026/12/16 23:30:39（Asia/Shanghai）
+- 验证对象：KLXQ Editor（`klxq-editor`），http://127.0.0.1:4173/
+- 审计数据生成时间：2026/12/17 09:21:07（Asia/Shanghai）
 - 原始机器可读结果：[feature-verification.json](feature-verification.json)（68 条记录，每条带 evidence）
 - 过程截图：[verification-feature-audit.png](verification-feature-audit.png)
 - 审计方式：本地 Chrome + `playwright-core`，逐条打开新的浏览器上下文并清空 localStorage，点击界面真实控件，随后对编辑器 DOM、输出或交互结果做断言；记录浏览器 console error 与 page error。
@@ -74,21 +74,21 @@
 
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
-| [Comments](https://tiptap.zhcndoc.com/comments/getting-started/overview) | `comments` | 补充 · 付费附加项 | 通过 · 本地等价实现 | quote: 可探索；cardPreview: 我 我 12/16 23:29:19 进行中 “可探索” 浏览器逐项审计评论 解决 删除；marksBefore=1；marksAfter=2 |
+| [Comments](https://tiptap.zhcndoc.com/comments/getting-started/overview) | `comments` | 补充 · 付费附加项 | 通过 · 本地等价实现 | quote: 可探索；cardPreview: 我 我 12/17 09:19:46 进行中 “可探索” 浏览器逐项审计评论 解决 删除；marksBefore=1；marksAfter=2 |
 | [Tracked Changes](https://tiptap.zhcndoc.com/tracked-changes/getting-started/overview) | `tracked-changes` | 补充 · 付费附加项 | 通过 · 本地等价实现 | activeTab: 审阅 0；open=true |
 
 ### Compare（2 项）
 
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
-| [SnapshotCompare](https://tiptap.zhcndoc.com/collaboration/documents/snapshot-compare) | `snapshot-compare` | 官方卡片 · Team 计划 | 通过 · 本地等价实现 | snapshots=1；markerFound=true；diffAddedNodes=1；diffPreview: ✨ Tiptap 编辑器功能图谱 这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱… |
-| [文档比较与分栏](https://tiptap.zhcndoc.com/compare/getting-started/overview) | `compare-inline` | 补充 · 付费附加项 | 通过 · 本地等价实现 | snapshots=1；markerFound=true；diffAddedNodes=1；diffPreview: ✨ Tiptap 编辑器功能图谱 这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱… |
+| [SnapshotCompare](https://tiptap.zhcndoc.com/collaboration/documents/snapshot-compare) | `snapshot-compare` | 官方卡片 · Team 计划 | 通过 · 本地等价实现 | snapshots=1；markerFound=true；diffAddedNodes=1；diffPreview: ✨ KLXQ Editor 功能图谱 KLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的… |
+| [文档比较与分栏](https://tiptap.zhcndoc.com/compare/getting-started/overview) | `compare-inline` | 补充 · 付费附加项 | 通过 · 本地等价实现 | snapshots=1；markerFound=true；diffAddedNodes=1；diffPreview: ✨ KLXQ Editor 功能图谱 KLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的… |
 
 ### Conversion（1 项）
 
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
-| [Conversion](https://tiptap.zhcndoc.com/conversion/getting-started/overview) | `conversion` | 补充 · 付费附加项 | 通过 · 本地等价实现 | tabs: ["导出当前文档","导入文件替换"]；filename: Tiptap 全功能逆向笔记.md；bytes=4859；head: # :sparkles: Tiptap 编辑器功能图谱 这是一个运行在本地的 **Tiptap** 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档… |
+| [Conversion](https://tiptap.zhcndoc.com/conversion/getting-started/overview) | `conversion` | 补充 · 付费附加项 | 通过 · 本地等价实现 | tabs: ["导出当前文档","导入文件替换"]；filename: KLXQ Editor 文档.md；bytes=4862；head: # :sparkles: KLXQ Editor 功能图谱 **KLXQ Editor** 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板… |
 
 ### Composable Docs（2 项）
 
@@ -130,7 +130,7 @@
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
 | [字体大小](https://tiptap.zhcndoc.com/editor/extensions/functionality/fontsize) | `font-size` | 官方卡片 · 开源 | 通过 · 直接运行 | span[style*="font-size"] → `<span style="font-size: 20px;">可探索</span>` |
-| [文本对齐](https://tiptap.zhcndoc.com/editor/extensions/functionality/textalign) | `text-align` | 官方卡片 · 开源 | 通过 · 直接运行 | evidence: `<p data-id="2f1965dc-cdc6-4942-a3fa-b41da4ae1a30" class="has-focus" style="text-align: center;">这是一个运行在本地的 <strong>Tiptap</strong> 全功能逆向工作台…` |
+| [文本对齐](https://tiptap.zhcndoc.com/editor/extensions/functionality/textalign) | `text-align` | 官方卡片 · 开源 | 通过 · 直接运行 | evidence: `<p data-id="70dc6262-713f-45b9-bd29-83d6cbe4fd99" class="has-focus" style="text-align: center;"><strong>KLXQ Editor</strong> 是一个运行在本地的 Tipt…` |
 | [行高](https://tiptap.zhcndoc.com/editor/extensions/functionality/line-height) | `line-height` | 官方卡片 · 开源 | 通过 · 直接运行 | evidence: `<span style="line-height: 1.9;">收拢</span>` |
 
 ### 文本块（9 项）
@@ -140,7 +140,7 @@
 | [Details](https://tiptap.zhcndoc.com/editor/extensions/nodes/details) | `details` | 官方卡片 · 开源 | 通过 · 直接运行 | before=1；after=2；expandable=true |
 | [DetailsContent](https://tiptap.zhcndoc.com/editor/extensions/nodes/details-content) | `details-content` | 官方卡片 · 开源 | 通过 · 直接运行 | before=1；after=2；insertedText: 这是 Details 扩展的可折叠内容块，点击摘要行即可展开或收起。 |
 | [DetailsSummary](https://tiptap.zhcndoc.com/editor/extensions/nodes/details-summary) | `details-summary` | 官方卡片 · 开源 | 通过 · 直接运行 | before=1；after=2；insertedText: 点击展开更多说明 |
-| [Heading](https://tiptap.zhcndoc.com/editor/extensions/nodes/heading) | `heading` | 官方卡片 · 开源 | 通过 · 直接运行 | evidence: `<h2 id="abf28e7f-8d40-44fa-b92d-b8e5802a7c9e" data-toc-id="abf28e7f-8d40-44fa-b92d-b8e5802a7c9e" class="has-focus">这是一个运行在本地的 <strong>Tipta…` |
+| [Heading](https://tiptap.zhcndoc.com/editor/extensions/nodes/heading) | `heading` | 官方卡片 · 开源 | 通过 · 直接运行 | evidence: `<h2 id="023b01a5-71b6-4516-a9af-c958cbd02990" data-toc-id="023b01a5-71b6-4516-a9af-c958cbd02990" class="has-focus"><strong>KLXQ Editor</str…` |
 | [引用块](https://tiptap.zhcndoc.com/editor/extensions/nodes/blockquote) | `blockquote` | 官方卡片 · 开源 | 通过 · 直接运行 | before=1；after=2 |
 | [文档](https://tiptap.zhcndoc.com/editor/extensions/nodes/document) | `document` | 官方卡片 · 开源 | 通过 · 直接运行 | headingFound=1 |
 | [横线](https://tiptap.zhcndoc.com/editor/extensions/nodes/horizontal-rule) | `horizontal-rule` | 官方卡片 · 开源 | 通过 · 直接运行 | before=1；after=2 |
@@ -201,8 +201,8 @@
 |---|---|---|---|---|
 | [占位符](https://tiptap.zhcndoc.com/editor/extensions/functionality/placeholder) | `placeholder` | 官方卡片 · 开源 | 通过 · 直接运行 | placeholder: 开始写作，或从左侧功能图谱插入一个富内容模块…；className: is-empty is-editor-empty has-focus；text: 林墨 · 设计陈曦 · 前端周屿 · 内容 |
 | [撤销/重做](https://tiptap.zhcndoc.com/editor/extensions/functionality/undo-redo) | `undo-redo` | 官方卡片 · 开源 | 通过 · 直接运行 | marker: 撤销重做审计标记；undoWorked=true；redoWorked=true |
-| [查找和替换](https://tiptap.zhcndoc.com/editor/extensions/functionality/find-and-replace) | `find-replace` | 官方卡片 · 开源 | 通过 · 直接运行 | countText: 5 个结果；replaced=true |
-| [隐形字符](https://tiptap.zhcndoc.com/editor/extensions/functionality/invisiblecharacters) | `invisible-characters` | 官方卡片 · 开源 | 通过 · 直接运行 | before=0；after=90 |
+| [查找和替换](https://tiptap.zhcndoc.com/editor/extensions/functionality/find-and-replace) | `find-replace` | 官方卡片 · 开源 | 通过 · 直接运行 | countText: 3 个结果；replaced=true |
+| [隐形字符](https://tiptap.zhcndoc.com/editor/extensions/functionality/invisiblecharacters) | `invisible-characters` | 官方卡片 · 开源 | 通过 · 直接运行 | before=0；after=93 |
 
 ### 文档辅助（3 项）
 
@@ -229,19 +229,19 @@
 
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
-| [Markdown](https://tiptap.zhcndoc.com/editor/markdown) | `markdown` | 补充 · 开源 | 通过 · 直接运行 | panelOpen=true；active: MD；preview: # :sparkles: Tiptap 编辑器功能图谱 这是一个运行在本地的 **Tiptap** 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档… |
+| [Markdown](https://tiptap.zhcndoc.com/editor/markdown) | `markdown` | 补充 · 开源 | 通过 · 直接运行 | panelOpen=true；active: MD；preview: # :sparkles: KLXQ Editor 功能图谱 **KLXQ Editor** 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板… |
 
 ### 文档（1 项）
 
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
-| [快照](https://tiptap.zhcndoc.com/collaboration/documents/snapshot) | `snapshot` | 官方卡片 · Start 计划 | 通过 · 本地等价实现 | snapshots=1；markerFound=true；diffAddedNodes=1；diffPreview: ✨ Tiptap 编辑器功能图谱 这是一个运行在本地的 Tiptap 全功能逆向工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的能力收拢到一张可操作的图谱… |
+| [快照](https://tiptap.zhcndoc.com/collaboration/documents/snapshot) | `snapshot` | 官方卡片 · Start 计划 | 通过 · 本地等价实现 | snapshots=1；markerFound=true；diffAddedNodes=1；diffPreview: ✨ KLXQ Editor 功能图谱 KLXQ Editor 是一个运行在本地的 Tiptap 全功能编辑工作台：从基础排版、富内容块，到审阅、白板、转换与导出，把分散在文档里的… |
 
 ### 补充核心扩展（10 项）
 
 | 功能 | ID | 来源 / 计划 | 验证结论 | 浏览器证据摘要 |
 |---|---|---|---|---|
-| [CodeBlockLowlight](https://tiptap.zhcndoc.com/editor/extensions/nodes/code-block) | `code-block` | 补充 · 开源 | 通过 · 直接运行 | evidence: `<pre data-id="cba274f6-4451-4964-8982-3593195a289f" class="has-focus"><code class="language-javascript">这是一个运行在本地的 <span class="hljs-title …` |
+| [CodeBlockLowlight](https://tiptap.zhcndoc.com/editor/extensions/nodes/code-block) | `code-block` | 补充 · 开源 | 通过 · 直接运行 | evidence: `<pre data-id="ffb07203-e9bf-4656-abde-42d6f701cdd1" class="has-focus"><code class="language-javascript"><span class="hljs-variable constant…` |
 | [Link](https://tiptap.zhcndoc.com/editor/extensions/marks/link) | `link` | 补充 · 开源 | 通过 · 直接运行 | evidence: `<a target="_blank" rel="noopener noreferrer nofollow" class="editor-link" href="https://example.com/audit-link">可探索</a>` |
 | [Image](https://tiptap.zhcndoc.com/editor/extensions/nodes/image) | `image` | 补充 · 开源 | 通过 · 直接运行 | before=1；after=2；fileName: audit-image.png；srcPrefix: data:image/png;base64,iVBORw0KGg |
 | [TableKit](https://tiptap.zhcndoc.com/editor/extensions/nodes/table) | `table` | 补充 · 开源 | 通过 · 直接运行 | before=1；after=2 |
@@ -249,7 +249,7 @@
 | [Strike](https://tiptap.zhcndoc.com/editor/extensions/marks/strike) | `strike` | 补充 · 开源 | 通过 · 直接运行 | s → `<s>可探索</s>` |
 | [Code](https://tiptap.zhcndoc.com/editor/extensions/marks/code) | `inline-code` | 补充 · 开源 | 通过 · 直接运行 | code → `<code>可探索</code>` |
 | [Subscript](https://tiptap.zhcndoc.com/editor/extensions/marks/subscript) | `subscript` | 补充 · 开源 | 通过 · 直接运行 | sub → `<sub>可探索</sub>` |
-| [CharacterCount](https://tiptap.zhcndoc.com/editor/extensions/functionality/character-count) | `character-count` | 补充 · 开源 | 通过 · 直接运行 | toast: 当前文档：1130 字符 / 723 词，上限 20,000 字符；storage: {"characters":1130,"words":99} |
+| [CharacterCount](https://tiptap.zhcndoc.com/editor/extensions/functionality/character-count) | `character-count` | 补充 · 开源 | 通过 · 直接运行 | toast: 当前文档：1141 字符 / 722 词，上限 20,000 字符；storage: {"characters":1141,"words":102} |
 | [Typography](https://tiptap.zhcndoc.com/editor/extensions/functionality/typography) | `typography` | 补充 · 开源 | 通过 · 直接运行 | transformedTail: kdown、HTML、DOCX 的导入，以及 Markdown、HTML、JSON、DOCX 的导出。所有转  © — …换均在浏览器本地完成，不上传任何内容。；toast: Typography 已启用：输入 --、...、(c)、(r)、(tm) 会智能替换为排版符号 |
 
 ## 3. 实现边界与说明

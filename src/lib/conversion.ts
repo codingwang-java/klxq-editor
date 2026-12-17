@@ -130,7 +130,7 @@ export function editorMarkdown(editor: Editor): string {
 }
 
 export function exportFilename(title: string, extension: string) {
-  const safe = (title || 'tiptap-atlas').replace(/[\\/:*?"<>|]+/g, '-').trim() || 'tiptap-atlas'
+  const safe = (title || 'klxq-editor').replace(/[\\/:*?"<>|]+/g, '-').trim() || 'klxq-editor'
   return `${safe}.${extension}`
 }
 
@@ -354,9 +354,9 @@ export function jsonToDocx(json: JSONContent): Document {
   }
   if (!children.length) children.push(new Paragraph(''))
   return new Document({
-    creator: 'Tiptap Atlas',
-    title: 'Tiptap Atlas Document',
-    description: 'Exported from a local Tiptap feature atlas.',
+    creator: 'KLXQ Editor',
+    title: 'KLXQ Editor Document',
+    description: 'Exported from KLXQ Editor.',
     sections: [{ children }],
   })
 }
